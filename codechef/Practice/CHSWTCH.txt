@@ -1,0 +1,8 @@
+// Problem: CHSWTCH
+// Platform: codechef
+// Language: ​​
+// Verdict: Accepted
+// URL: https://www.codechef.com/DSAMONDAY031/problems/CHSWTCH
+// Solved on: 2026-11-30T16:19:52.021Z
+
+# cook your dish here
