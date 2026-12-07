@@ -3,10 +3,6 @@
 // Language: C++​
 // Verdict: Accepted
 // URL: https://www.codechef.com/DSAMONDAY032/problems/RSTRR
-// Solved on: 2026-12-07T15:48:34.240Z
+// Solved on: 2026-12-07T15:56:44.076Z
 
-4
-aabbc
-zzzzx
-k
-aabb
+// source not captured automatically - open the solution page and copy it manually
