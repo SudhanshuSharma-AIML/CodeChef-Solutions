@@ -1,0 +1,8 @@
+// Problem: SIGTOW
+// Platform: codechef
+// Language: ​​
+// Verdict: Accepted
+// URL: https://www.codechef.com/DSAMONDAY032/problems/SIGTOW
+// Solved on: 2026-12-07T15:56:55.348Z
+
+# cook your dish here
