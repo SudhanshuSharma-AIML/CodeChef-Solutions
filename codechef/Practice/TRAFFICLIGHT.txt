@@ -1,0 +1,8 @@
+// Problem: TRAFFICLIGHT
+// Platform: codechef
+// Language: ​​
+// Verdict: Accepted
+// URL: https://www.codechef.com/START268D/problems/TRAFFICLIGHT
+// Solved on: 2026-12-09T15:51:03.679Z
+
+# cook your dish here
