@@ -1,0 +1,8 @@
+// Problem: CAKEQUEUE
+// Platform: codechef
+// Language: ​​
+// Verdict: Accepted
+// URL: https://www.codechef.com/START268D/problems/CAKEQUEUE
+// Solved on: 2026-12-09T15:58:08.985Z
+
+# cook your dish here
