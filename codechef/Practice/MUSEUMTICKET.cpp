@@ -3,12 +3,6 @@
 // Language: C++​
 // Verdict: Accepted
 // URL: https://www.codechef.com/START268D/problems/MUSEUMTICKET
-// Solved on: 2026-12-09T15:53:53.604Z
+// Solved on: 2026-12-09T15:55:25.496Z
 
-#include <bits/stdc++.h>
-using namespace std;
-
-int main() {
-	// your code goes here
-
-}
+// source not captured automatically - open the solution page and copy it manually
