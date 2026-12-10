@@ -4,7 +4,7 @@
 // Language: cpp
 // Verdict: Accepted
 // URL: https://leetcode.com/problems/maximum-product-of-two-elements-in-an-array/
-// Solved on: 2026-12-10T09:52:58.120Z
+// Solved on: 2026-12-10T09:53:08.131Z
 
 class Solution {
 public:
