@@ -1,0 +1,8 @@
+// Problem: SUMOFDIST
+// Platform: codechef
+// Language: ​​
+// Verdict: Accepted
+// URL: https://www.codechef.com/START270D/problems/SUMOFDIST
+// Solved on: 2026-12-23T16:17:03.592Z
+
+# cook your dish here
