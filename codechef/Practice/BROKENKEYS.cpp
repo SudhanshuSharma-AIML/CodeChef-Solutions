@@ -3,6 +3,6 @@
 // Language: C++​
 // Verdict: Accepted
 // URL: https://www.codechef.com/START270D/problems/BROKENKEYS
-// Solved on: 2026-12-23T16:22:03.489Z
+// Solved on: 2026-12-23T16:25:27.261Z
 
-# cook your dish here
+// source not captured automatically - open the solution page and copy it manually
