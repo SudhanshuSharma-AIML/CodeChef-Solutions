@@ -4,7 +4,7 @@
 // Language: cpp
 // Verdict: Accepted
 // URL: https://leetcode.com/problems/check-completeness-of-a-binary-tree/
-// Solved on: 2026-12-29T04:23:29.159Z
+// Solved on: 2026-12-29T04:29:49.607Z
 
 /**
  * Definition for a binary tree node.
@@ -20,19 +20,24 @@
 class Solution {
 public:
     bool isCompleteTree(TreeNode* root) {
+        if(root==nullptr) return true;
         queue<TreeNode*> q;
         q.push(root);
-        bool flag=false;
+        bool gap=false;
         while(!q.empty()){
-            TreeNode* node=q.front();
+            TreeNode* temp=q.front();
             q.pop();
-            if(node==nullptr)
-                flag=true;
-             else{
-                if(flag==true) return false;
-                q.push(node->left);
-                q.push(node->right);
+            if(temp->left!=nullptr){
+                if(gap) return false;
+                q.push(temp->left);
             }
+            else gap=true;
+
+            if(temp->right!=nullptr){
+                if(gap) return false;
+                q.push(temp->right);
+            }
+            else gap=true;
         }
         return true;
     }
