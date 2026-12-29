@@ -4,7 +4,7 @@
 // Language: cpp
 // Verdict: Accepted
 // URL: https://leetcode.com/problems/binary-tree-right-side-view/
-// Solved on: 2026-12-29T04:32:39.282Z
+// Solved on: 2026-12-29T04:33:25.306Z
 
 /**
  * Definition for a binary tree node.
@@ -21,22 +21,15 @@ class Solution {
 public:
     vector<int> rightSideView(TreeNode* root) {
         vector<int> ans;
-        if(root==nullptr) return ans;
-        queue<TreeNode*> q;
-        q.push(root);
-        while(!q.empty()){
-            int n=q.size();
-            for(int i=0;i<n;i++){
-                TreeNode* temp=q.front();
-                q.pop();
-                if(i==n-1)
-                    ans.push_back(temp->val);
-                if(temp->left!=nullptr)
-                    q.push(temp->left);
-                if(temp->right!=nullptr)
-                    q.push(temp->right);
-            }
-        }
+        helper(root,0,ans);
         return ans;
+    }
+
+    void helper(TreeNode* root,int level,vector<int>& ans){
+        if(root==nullptr) return;
+        if(level==ans.size())
+            ans.push_back(root->val);
+        helper(root->right,level+1,ans);
+        helper(root->left,level+1,ans);
     }
 };
