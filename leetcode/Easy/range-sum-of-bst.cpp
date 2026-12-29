@@ -4,7 +4,7 @@
 // Language: cpp
 // Verdict: Accepted
 // URL: https://leetcode.com/problems/range-sum-of-bst/
-// Solved on: 2026-12-29T03:44:05.143Z
+// Solved on: 2026-12-29T03:54:43.059Z
 
 /**
  * Definition for a binary tree node.
@@ -19,17 +19,15 @@
  */
 class Solution {
 public:
-    int rangeSumBST(TreeNode* root, int low, int high) {
-        int ans=0;
-        helper(root,low,high,ans);
-        return ans;
-    }
-
-    void helper(TreeNode* root,int low,int high,int& ans){
-        if(root==nullptr) return;
+    int rangeSumBST(TreeNode* root,int low,int high) {
+        int sum=0;
+        if(root==nullptr) return sum;
+        if(root->val>low)
+            sum+=rangeSumBST(root->left,low,high);
         if(root->val>=low && root->val<=high)
-            ans+=root->val;
-        helper(root->left,low,high,ans);
-        helper(root->right,low,high,ans);
+            sum+=root->val;
+        if(root->val<high)
+            sum+=rangeSumBST(root->right,low,high);
+        return sum;
     }
 };
