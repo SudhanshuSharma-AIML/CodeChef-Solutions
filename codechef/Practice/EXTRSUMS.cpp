@@ -3,12 +3,6 @@
 // Language: C++​
 // Verdict: Accepted
 // URL: https://www.codechef.com/START271D/problems/EXTRSUMS
-// Solved on: 2026-12-30T16:19:41.504Z
+// Solved on: 2026-12-30T16:22:00.570Z
 
-3
-5
-5 4 11 13 11
-3
-3 6 9
-4
-5 7 6 10
+// source not captured automatically - open the solution page and copy it manually
